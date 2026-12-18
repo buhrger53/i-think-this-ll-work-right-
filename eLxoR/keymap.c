@@ -43,11 +43,11 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
                                                     MT(MOD_LCTL, KC_SPACE),KC_TRANSPARENT,                                 KC_TRANSPARENT, KC_LEFT_SHIFT
   ),
   [2] = LAYOUT_voyager(
-    KC_TRANSPARENT, STN_N1,         STN_N2,         STN_N3,         STN_N4,         STN_N5,                                         STN_N6,         STN_N7,         STN_N8,         STN_N9,         STN_NA,         STN_NB,         
-    KC_TRANSPARENT, STN_S1,         STN_TL,         STN_PL,         STN_HL,         STN_ST1,                                        STN_ST3,        STN_FR,         STN_PR,         STN_LR,         STN_TR,         STN_DR,         
-    KC_TRANSPARENT, STN_S2,         STN_KL,         STN_WL,         STN_RL,         STN_ST2,                                        STN_ST4,        STN_RR,         STN_BR,         STN_GR,         STN_SR,         STN_ZR,         
-    KC_TRANSPARENT, KC_LEFT_ALT,    STN_RES1,       STN_RES2,       STN_A,          STN_O,                                          STN_E,          STN_U,          QK_STENO_GEMINI,QK_STENO_BOLT,  KC_RIGHT_ALT,   STN_PWR,        
-                                                    STN_NC,         KC_TRANSPARENT,                                 KC_TRANSPARENT, STN_NC
+    KC_TRANSPARENT, ST_N1,          ST_N2,          ST_N3,          ST_N4,          ST_N5,                                          ST_N6,          ST_N7,          ST_N8,          ST_N9,          ST_NA,          ST_NB,         
+    KC_TRANSPARENT, ST_S1,          ST_TL,          ST_PL,          ST_HL,          ST_ST1,                                         ST_ST3,         ST_FR,          ST_PR,          ST_LR,          ST_TR,          ST_DR,         
+    KC_TRANSPARENT, ST_S2,          ST_KL,          ST_WL,          ST_RL,          ST_ST2,                                         ST_ST4,         ST_RR,          ST_BR,          ST_GR,          ST_SR,          ST_ZR,         
+    KC_TRANSPARENT, KC_LEFT_ALT,    ST_RES1,       ST_RES2,       ST_A,           ST_O,                                           ST_E,           ST_U,           QK_STENO_GEMINI,QK_STENO_BOLT,  KC_RIGHT_ALT,   ST_PWR,        
+                                                    ST_NC,          KC_TRANSPARENT,                                 KC_TRANSPARENT, ST_NC 
   ),
   [3] = LAYOUT_voyager(
     KC_TRANSPARENT, KC_NO,          KC_NO,          KC_NO,          KC_NO,          KC_NO,                                          KC_NO,          KC_NO,          KC_NO,          KC_NO,          KC_NO,          KC_TRANSPARENT, 
@@ -140,12 +140,6 @@ uint16_t get_tapping_term(uint16_t keycode, keyrecord_t *record) {
             return TAPPING_TERM -5;
         case MT(MOD_RCTL, KC_J):
             return TAPPING_TERM -5;
-        case STN_RL:
-            return TAPPING_TERM + 30;
-        case STN_RR:
-            return TAPPING_TERM + 30;
-        case STN_ZR:
-            return TAPPING_TERM + 50;
         default:
             return TAPPING_TERM;
     }
